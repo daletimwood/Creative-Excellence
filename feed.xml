@@ -11,6 +11,13 @@
     <itunes:category text="Arts"/>
     <itunes:category text="Personal Journals"/>
     <item>
+      <title>Creative Excellence — Saturday, December 5, 2026</title>
+      <description>Covering: The Poetry Society &lt;marketing@poetrysociety.org.uk&gt;, Little Toller Books &lt;gracie@littletoller.co.uk&gt;, Waterstones &lt;team@email1.waterstones.com&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 06:41:10 +0000</pubDate>
+      <guid isPermaLink="false">creative-excellence-2026-12-05</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-12-05.m4a" type="audio/mp4" length="1452596"/>
+    </item>
+    <item>
       <title>Creative Excellence — Friday, December 4, 2026</title>
       <description>Covering: Poetry Daily &lt;poetrydaily@poems.com&gt;, Granta Magazine &lt;newsletters@granta.com&gt;, Waterstones &lt;team@email1.waterstones.com&gt;, Joseph Di Prisco &lt;jdp@newliteraryproject.org&gt;</description>
       <pubDate>Fri, 04 Dec 2026 06:45:07 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Wed, 07 Oct 2026 06:49:23 +0100</pubDate>
       <guid isPermaLink="false">creative-excellence-2026-10-07</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-10-07.m4a" type="audio/mp4" length="2195751"/>
-    </item>
-    <item>
-      <title>Creative Excellence — Tuesday, October 6, 2026</title>
-      <description>Covering: Bridget Chapman at Forbes Vetted &lt;shopping@email.forbes.com&gt;, "Forbes Vetted | The Find" &lt;shopping@email.forbes.com&gt;, The Free Press &lt;bariweiss+the-big-read@substack.com&gt;, The Free Press &lt;bariweiss+the-front-page@substack.com&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;</description>
-      <pubDate>Tue, 06 Oct 2026 06:41:26 +0100</pubDate>
-      <guid isPermaLink="false">creative-excellence-2026-10-06</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-10-06.m4a" type="audio/mp4" length="1276059"/>
     </item>
   </channel>
 </rss>
