@@ -11,6 +11,13 @@
     <itunes:category text="Arts"/>
     <itunes:category text="Personal Journals"/>
     <item>
+      <title>Creative Excellence — Sunday, December 6, 2026</title>
+      <description>Covering: Poetry Daily &lt;poetrydaily@poems.com&gt;, Waterstones &lt;team@email1.waterstones.com&gt;</description>
+      <pubDate>Sun, 06 Dec 2026 06:26:54 +0000</pubDate>
+      <guid isPermaLink="false">creative-excellence-2026-12-06</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-12-06.m4a" type="audio/mp4" length="1687068"/>
+    </item>
+    <item>
       <title>Creative Excellence — Saturday, December 5, 2026</title>
       <description>Covering: The Poetry Society &lt;marketing@poetrysociety.org.uk&gt;, Little Toller Books &lt;gracie@littletoller.co.uk&gt;, Waterstones &lt;team@email1.waterstones.com&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;</description>
       <pubDate>Sat, 05 Dec 2026 06:41:10 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Thu, 08 Oct 2026 06:47:36 +0100</pubDate>
       <guid isPermaLink="false">creative-excellence-2026-10-08</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-10-08.m4a" type="audio/mp4" length="2174425"/>
-    </item>
-    <item>
-      <title>Creative Excellence — Wednesday, October 7, 2026</title>
-      <description>Covering: Poetry Daily &lt;poetrydaily@poems.com&gt;, Granta Magazine &lt;newsletters@granta.com&gt;, The Free Press &lt;bariweiss+the-front-page@substack.com&gt;, "Aarron &amp; Eli from Design Better" &lt;thecuriositydepartment@substack.com&gt;, The Free Press &lt;bariweiss+the-big-read@substack.com&gt;</description>
-      <pubDate>Wed, 07 Oct 2026 06:49:23 +0100</pubDate>
-      <guid isPermaLink="false">creative-excellence-2026-10-07</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-10-07.m4a" type="audio/mp4" length="2195751"/>
     </item>
   </channel>
 </rss>
