@@ -11,6 +11,13 @@
     <itunes:category text="Arts"/>
     <itunes:category text="Personal Journals"/>
     <item>
+      <title>Creative Excellence — Thursday, December 10, 2026</title>
+      <description>Covering: Waterstones &lt;team@email1.waterstones.com&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;, The Marginalian by Maria Popova (Midweek Edition) &lt;newsletter@themarginalian.org&gt;, Seren Books &lt;seren@serenbooks.com&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 06:46:55 +0000</pubDate>
+      <guid isPermaLink="false">creative-excellence-2026-12-10</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-12-10.m4a" type="audio/mp4" length="1095191"/>
+    </item>
+    <item>
       <title>Creative Excellence — Wednesday, December 9, 2026</title>
       <description>Covering: Waterstones &lt;team@email1.waterstones.com&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;</description>
       <pubDate>Wed, 09 Dec 2026 06:52:55 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Mon, 12 Oct 2026 06:28:28 +0100</pubDate>
       <guid isPermaLink="false">creative-excellence-2026-10-12</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-10-12.m4a" type="audio/mp4" length="1483414"/>
-    </item>
-    <item>
-      <title>Creative Excellence — Sunday, October 11, 2026</title>
-      <description>Covering: The Free Press &lt;bariweiss+the-weekend-press@substack.com&gt;, Hayley from VERVE Poetry Festival &lt;vervepoetry@substack.com&gt;, Tetragrammaton Editorial &lt;rickrubin+tetra@substack.com&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;</description>
-      <pubDate>Sun, 11 Oct 2026 06:40:43 +0100</pubDate>
-      <guid isPermaLink="false">creative-excellence-2026-10-11</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-10-11.m4a" type="audio/mp4" length="1486552"/>
     </item>
   </channel>
 </rss>
