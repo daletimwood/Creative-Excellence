@@ -11,6 +11,13 @@
     <itunes:category text="Arts"/>
     <itunes:category text="Personal Journals"/>
     <item>
+      <title>Creative Excellence — Friday, December 11, 2026</title>
+      <description>Covering: Asymptote Journal &lt;mailer@asymptotejournal.com&gt;, Waterstones &lt;team@email1.waterstones.com&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 06:44:11 +0000</pubDate>
+      <guid isPermaLink="false">creative-excellence-2026-12-11</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-12-11.m4a" type="audio/mp4" length="918810"/>
+    </item>
+    <item>
       <title>Creative Excellence — Thursday, December 10, 2026</title>
       <description>Covering: Waterstones &lt;team@email1.waterstones.com&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;, The Marginalian by Maria Popova (Midweek Edition) &lt;newsletter@themarginalian.org&gt;, Seren Books &lt;seren@serenbooks.com&gt;</description>
       <pubDate>Thu, 10 Dec 2026 06:46:55 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Tue, 13 Oct 2026 06:51:02 +0100</pubDate>
       <guid isPermaLink="false">creative-excellence-2026-10-13</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-10-13.m4a" type="audio/mp4" length="3551872"/>
-    </item>
-    <item>
-      <title>Creative Excellence — Monday, October 12, 2026</title>
-      <description>Covering: The Free Press &lt;bariweiss+the-big-read@substack.com&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;, Nadia Bolz-Weber from The Corners  &lt;thecorners@substack.com&gt;, "The Marginalian by Maria Popova (Midweek Edition)" &lt;newsletter@themarginalian.org&gt;, The Free Press &lt;bariweiss@substack.com&gt;</description>
-      <pubDate>Mon, 12 Oct 2026 06:28:28 +0100</pubDate>
-      <guid isPermaLink="false">creative-excellence-2026-10-12</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-10-12.m4a" type="audio/mp4" length="1483414"/>
     </item>
   </channel>
 </rss>
