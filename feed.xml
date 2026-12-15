@@ -11,6 +11,13 @@
     <itunes:category text="Arts"/>
     <itunes:category text="Personal Journals"/>
     <item>
+      <title>Creative Excellence — Tuesday, December 15, 2026</title>
+      <description>Covering: Poetry Daily &lt;poetrydaily@poems.com&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 06:54:16 +0000</pubDate>
+      <guid isPermaLink="false">creative-excellence-2026-12-15</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-12-15.m4a" type="audio/mp4" length="1639397"/>
+    </item>
+    <item>
       <title>Creative Excellence — Monday, December 14, 2026</title>
       <description>Covering: Granta Magazine &lt;newsletters@granta.com&gt;, The Marginalian by Maria Popova (Sunday Edition) &lt;newsletter@themarginalian.org&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;</description>
       <pubDate>Mon, 14 Dec 2026 06:37:42 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Sat, 17 Oct 2026 06:45:44 +0100</pubDate>
       <guid isPermaLink="false">creative-excellence-2026-10-17</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-10-17.m4a" type="audio/mp4" length="1893769"/>
-    </item>
-    <item>
-      <title>Creative Excellence — Friday, October 16, 2026</title>
-      <description>Covering: Forbes Vetted &lt;shopping@email.forbes.com&gt;, The Free Press &lt;bariweiss+the-big-read@substack.com&gt;, The Free Press &lt;bariweiss+the-front-page@substack.com&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;</description>
-      <pubDate>Fri, 16 Oct 2026 06:43:17 +0100</pubDate>
-      <guid isPermaLink="false">creative-excellence-2026-10-16</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-10-16.m4a" type="audio/mp4" length="2268805"/>
     </item>
   </channel>
 </rss>
