@@ -11,6 +11,13 @@
     <itunes:category text="Arts"/>
     <itunes:category text="Personal Journals"/>
     <item>
+      <title>Creative Excellence — Wednesday, December 23, 2026</title>
+      <description>Covering: Little Toller Books &lt;gracie@littletoller.co.uk&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;, Joseph Di Prisco &lt;jdp@newliteraryproject.org&gt;, Grassroots Trust &lt;admin@grassroots.org.uk&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 06:46:54 +0000</pubDate>
+      <guid isPermaLink="false">creative-excellence-2026-12-23</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-12-23.m4a" type="audio/mp4" length="1540937"/>
+    </item>
+    <item>
       <title>Creative Excellence — Monday, December 21, 2026</title>
       <description>Covering: (no emails today)</description>
       <pubDate>Mon, 21 Dec 2026 06:15:20 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Thu, 22 Oct 2026 06:38:34 +0100</pubDate>
       <guid isPermaLink="false">creative-excellence-2026-10-22</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-10-22.m4a" type="audio/mp4" length="2768039"/>
-    </item>
-    <item>
-      <title>Creative Excellence — Wednesday, October 21, 2026</title>
-      <description>Covering: Joseph Di Prisco &lt;jdp@newliteraryproject.org&gt;, Hayley from VERVE Poetry Festival &lt;vervepoetry@substack.com&gt;, Peter Smith Rewilding &lt;peeta462032@substack.com&gt;, The Free Press &lt;bariweiss+the-big-read@substack.com&gt;, The Free Press &lt;bariweiss+free-press-events@substack.com&gt;, The Free Press &lt;bariweiss+the-front-page@substack.com&gt;, Poetry Daily &lt;poetrydaily@poems.com&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 06:43:55 +0100</pubDate>
-      <guid isPermaLink="false">creative-excellence-2026-10-21</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/creative/episodes/creative-2026-10-21.m4a" type="audio/mp4" length="2805943"/>
     </item>
   </channel>
 </rss>
